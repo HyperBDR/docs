@@ -8,8 +8,9 @@
 
 块存储平台通过下拉列表选择“AWS中国(SDK v1.34.93)”，根据接入块存储的实际情况，填写以下平台鉴权信息：
 
-> 若您不确定相关信息如何获取，可点击下方“点击查看”了解详细操作说明。<br>
-> [👉 点击查看](../../poc/aws-target-pre-settings.html#create-aws-iam-account-for-dr-purpose)
+::: tip 鉴权信息获取指引
+若您不确定相关信息如何获取，可点击 👉 **[点击查看](../../poc/aws-target-pre-settings.html#create-aws-iam-account-for-dr-purpose)** 了解详细操作说明。
+:::
 
 ![](./images/awschina_sdkv1_34_93-addto-1.png)
 
@@ -18,8 +19,8 @@
 | **配置项**           | **示例值**                          | **说明**                                                                           |
 | ----------------- | -------------------------------- | -------------------------------------------------------------------------------- |
 | 块存储平台             | AWS中国（SDK v1.34.93）              | 通过下拉列表找到并选择AWS中国(SDK v1.34.93)                                                   |
-| Access Key ID     | AKIA5SII3Q•••••••••••••••        | 访问 AWS API 的密钥 ID，具有该账户完全权限\<br>获取方式：登录 AWS 管理控制台 → 指向右上角【用户名】→ 点击【安全凭证】→ 选择【用户】 |
-| Access Key Secret | •••••••••••••••••••••••••••••••• | 访问 AWS API 的密钥 Secret，具有该账户完全权限\<br>获取方式同上，填写时建议隐藏显示                             |
+| Access Key ID     | AKIA5SII3Q•••••••••••••••        | 访问 AWS API 的密钥 ID，具有该账号权限，具体配置权限可参考：[AWS IAM 权限要求](../../poc/aws-target-pre-settings.md#aws-iam-permission-requirements) |
+| Access Key Secret | •••••••••••••••••••••••••••••••• | 访问 AWS API 的密钥 Secret，具有该账号权限，具体配置权限可参考：[AWS IAM 权限要求](../../poc/aws-target-pre-settings.md#aws-iam-permission-requirements) |
 | 区域                | 自动获取 / 自定义                       | 当模式为自动获取时点击“刷新获取”按钮拉取最新区域信息，可通过下拉列表选则对应 AWS 区域                                   |
 | 名称                | test                             | 如果不填写名称，系统将自动为您生成一个默认的名称。                                                        |
 

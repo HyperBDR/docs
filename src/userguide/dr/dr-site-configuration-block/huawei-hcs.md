@@ -8,8 +8,9 @@ From the top navigation bar, select **"Configuration" → "Storage Configuration
 
 Select "Huawei Cloud Stack(HCS)(v8.2.x/v8.3.x)" from the block storage platform dropdown list, and fill in the following platform authentication information according to the actual situation of the block storage to be connected:
 
-> If you are not sure how to obtain the relevant information, you can click "Click to view" below for detailed instructions.<br>
-> [👉 Click to view](../../faq/faq.md#how-to-obtain-huawei-cloud-hcs-8-x-platform-credentials-information)
+::: tip Auth Info Guide
+If you are not sure how to obtain the relevant information, click 👉 **[Click to view](../../faq/faq.md#how-to-obtain-huawei-cloud-hcs-8-x-platform-credentials-information)** for detailed instructions.
+:::
 
 ![](./images/huaweicloudstack_hcs__v8_2_x_v8_3_x-addblockstorage-1.png)
 ![](./images/huaweicloudstack_hcs__v8_2_x_v8_3_x-addblockstorage-2.png)
