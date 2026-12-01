@@ -15,8 +15,8 @@ In the recovery platform dropdown, select "Tencent Cloud". Fill in the following
 | **Configuration Item**             | **Example Value**                        | **Description**                                                                                                                                           |
 |------------------------|----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 | Select Recovery Platform | Alibaba Cloud                    | Find and select Alibaba Cloud from the dropdown list.                                                                                                               |
-| Access Key ID          | HPUAAG0B2•••••••••••••••         | The key for accessing Alibaba Cloud API with full account permissions. Log in to the management console - Personal Information (top-right corner) - Access [KeyManagement]. |
-| Access Key Secret      | •••••••••••••••••••••••••••••••• | The key for accessing Alibaba Cloud API with full account permissions. Log in to the management console - Personal Information (top-right corner) - Access [KeyManagement]. |
+| Access Key ID          | HPUAAG0B2•••••••••••••••         | The key for accessing Alibaba Cloud API with the account permissions. For specific permission configuration, refer to [Alibaba Cloud RAM Permission Requirements](../../poc/aliyun-pre-settings.md#alibaba-cloud-ram-permission-requirements). |
+| Access Key Secret      | •••••••••••••••••••••••••••••••• | The key for accessing Alibaba Cloud API with the account permissions. For specific permission configuration, refer to [Alibaba Cloud RAM Permission Requirements](../../poc/aliyun-pre-settings.md#alibaba-cloud-ram-permission-requirements). |
 
 After filling in the authentication information, click **"Next"** to proceed to **"Target Configuration"**.
 

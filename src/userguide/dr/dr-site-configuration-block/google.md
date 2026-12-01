@@ -8,8 +8,9 @@ From the top navigation bar, select **"Configuration" → "Storage Configuration
 
 Select "Google cloud(sDK v1.19.0)" from the block storage platform dropdown list. Fill in the following authentication information according to your actual environment:
 
-> If you're unsure how to obtain the relevant information, you can click 'Click to View' below for detailed instructions:<br>
-> [👉 Click to View](../../faq/faq.html#_1-project-id)
+::: tip Auth Info Guide
+If you are unsure how to obtain the relevant information, click 👉 **[Click to View](../../faq/faq.html#_1-project-id)** for detailed instructions.
+:::
 
 ![](./images/google-addblockstorage-1.png)
 

@@ -15,8 +15,8 @@ Select "Alibaba Cloud" from the block storage platform dropdown list. Fill in th
 | **Field**           | **Example Value**                          | **Description**                                                                  |
 | ----------------- | -------------------------------- | ----------------------------------------------------------------------- |
 | Block Storage Platform             | Alibaba Cloud                              | Find and select Alibaba Cloud from the dropdown list.                                                          |
-| Access Key ID     | HPUAAG0B2•••••••••••••••         | The key for accessing Alibaba Cloud API, with full account permissions. Log in to the management console → top right personal info → [Accesskey Management].                  |
-| Access Key Secret | •••••••••••••••••••••••••••••••• | The key for accessing Alibaba Cloud API, with full account permissions. Log in to the management console → top right personal info → [Accesskey Management].                  |
+| Access Key ID     | HPUAAG0B2•••••••••••••••         | The key for accessing Alibaba Cloud API with the account permissions. For specific permission configuration, refer to [Alibaba Cloud RAM Permission Requirements](../../poc/aliyun-pre-settings.md#alibaba-cloud-ram-permission-requirements). |
+| Access Key Secret | •••••••••••••••••••••••••••••••• | The key for accessing Alibaba Cloud API with the account permissions. For specific permission configuration, refer to [Alibaba Cloud RAM Permission Requirements](../../poc/aliyun-pre-settings.md#alibaba-cloud-ram-permission-requirements). |
 | Driver Injection            | Yes / No                            | Only applicable when starting hosts on the same virtualization platform. Skip driver adaptation only if necessary. (Not recommended) Skipping driver adaptation may cause the host to fail to start properly. Please use this option with caution. |
 
 After adding the platform account, click **"Next"** to start **"Set Up Cloud Sync Gateway"**.

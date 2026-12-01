@@ -8,8 +8,9 @@ From the top navigation bar, select **"Configuration" → "Storage Configuration
 
 Select "AWS China (SDK v1.34.93)" from the block storage platform dropdown list. Fill in the following authentication information according to your actual environment:
 
-> If you're unsure how to obtain the relevant information, you can click 'Click to View' below for detailed instructions:<br>
-> [👉 Click to View](../../poc/aws-target-pre-settings.html#create-aws-iam-account-for-dr-purpose)
+::: tip Auth Info Guide
+If you are unsure how to obtain the relevant information, click 👉 **[Click to View](../../poc/aws-target-pre-settings.html#create-aws-iam-account-for-dr-purpose)** for detailed instructions.
+:::
 
 ![](./images/awschina_sdkv1_34_93-addto-1.png)
 
@@ -18,8 +19,8 @@ Select "AWS China (SDK v1.34.93)" from the block storage platform dropdown list.
 | **Field**           | **Example**                          | **Description**                                                                           |
 |---------------------|--------------------------------------|-------------------------------------------------------------------------------------------|
 | Block Storage Platform | AWS China (SDK v1.34.93)           | Select AWS China (SDK v1.34.93) from the dropdown list                                    |
-| Access Key ID         | AKIA5SII3Q•••••••••••••••           | The key for accessing AWS API with full account permissions. Log in to the AWS console → hover over the top-right [Username] → click [My Credentials] → select [Users]. |
-| Access Key Secret     | ••••••••••••••••••••••••••••••••    | The secret for accessing AWS API with full account permissions. Log in as above.           |
+| Access Key ID         | AKIA5SII3Q•••••••••••••••           | The key for accessing AWS API with the account permissions. For specific permission configuration, refer to [AWS IAM Permission Requirements](../../poc/aws-target-pre-settings.md#aws-iam-permission-requirements). |
+| Access Key Secret     | ••••••••••••••••••••••••••••••••    | The secret for accessing AWS API with the account permissions. For specific permission configuration, refer to [AWS IAM Permission Requirements](../../poc/aws-target-pre-settings.md#aws-iam-permission-requirements). |
 | Region               | Automatic / Custom                   | In automatic mode, click "Refresh" to get the latest regions. Select the required AWS region from the dropdown list. |
 | Name                 | test                                 | If not specified, the system will generate a default name for you.                        |
 
