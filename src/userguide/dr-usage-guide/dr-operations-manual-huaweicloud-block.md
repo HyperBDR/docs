@@ -148,7 +148,7 @@ Huawei Cloud API has been updated to SDK v3. It is recommended to use Huawei Clo
 
 - Access Key ID: Huawei Cloud account"s Access Key ID
 - Access Key Secret: Huawei Cloud account"s Access Key Secret
-- Project Name: The key for accessing Huawei Cloud API with full account permissions.
+- Project Name: The key for accessing Huawei Cloud API with the account permissions. For specific permission configuration, refer to [Huawei Cloud IAM Permission Requirements](../../poc/huaweicloud-pre-settings.md#huawei-cloud-iam-permission-requirements).
 
 After confirming the entered information, click the **"Next"** button.  
 ![hyperbdruserguide-vmwaretohuaweicloud-blockstoragemode-15.png](./images/hyperbdruserguide-vmwaretohuaweicloud-blockstoragemode-15.png)

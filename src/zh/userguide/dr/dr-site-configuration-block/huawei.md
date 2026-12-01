@@ -8,8 +8,9 @@
 
 块存储平台通过下拉列表选择“华为云(推荐使用，SDKv3.1.86)”，根据接入块存储的实际情况，填写以下平台鉴权信息：
 
-> 若您不确定相关信息如何获取，可点击下方“点击查看”了解详细操作说明。<br>
-> [👉 点击查看](https://qa.oneprocloud.com/questions/D1W2)
+::: tip 鉴权信息获取指引
+若您不确定相关信息如何获取，可点击 👉 **[点击查看](https://qa.oneprocloud.com/questions/D1W2)** 了解详细操作说明。
+:::
 
 ![](./images/huaweicloud_recommendeduse_sdkv3_1_86-addblockstorage-1.png)
 

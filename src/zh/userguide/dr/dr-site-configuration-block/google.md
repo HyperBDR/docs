@@ -8,8 +8,9 @@
 
 块存储平台通过下拉列表选择“Google cloud(sDK v1.19.0)”，根据接入块存储的实际情况，填写以下平台鉴权信息：
 
-> 若您不确定相关信息如何获取，可点击下方“点击查看”了解详细操作说明。<br>
-> [👉 点击查看](../../poc/googlecloud-pre-settings.html#create-a-service-account-key)
+::: tip 鉴权信息获取指引
+若您不确定相关信息如何获取，可点击 👉 **[点击查看](../../poc/googlecloud-pre-settings.html#create-a-service-account-key)** 了解详细操作说明。
+:::
 
 ![](./images/google-addblockstorage-1.png)
 

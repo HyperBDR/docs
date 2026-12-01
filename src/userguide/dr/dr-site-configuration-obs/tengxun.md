@@ -15,8 +15,8 @@ In the recovery platform dropdown, select "Tencent Cloud". Fill in the following
 | **Configuration Item**  | **Example Value**                | **Description**                                                                                                                                                              |
 |-------------------------|----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Select Recovery Platform | Tencent Cloud                   | Select **Tencent Cloud** from the dropdown list.                                                                                                                              |
-| Access Key ID           | HPUAAG0B2•••••••••••••••         | This is the key used to access the Tencent Cloud API with full account permissions.<br>Navigate to: **Management Console → Personal Info (top-right) → Access Management → API Key Management**. |
-| Access Key Secret       | •••••••••••••••••••••••••••••••• | This is the secret key used to access the Tencent Cloud API with full account permissions.<br>Navigate to: **Management Console → Personal Info → Access Management → API Key Management**.        |
+| Access Key ID           | HPUAAG0B2•••••••••••••••         | This is the key used to access the Tencent Cloud API with the account permissions. |
+| Access Key Secret       | •••••••••••••••••••••••••••••••• | This is the secret key used to access the Tencent Cloud API with the account permissions. |
 | App ID                  | 125••••••••                      | A required credential for Tencent Cloud API requests.<br>Navigate to: **Management Console → Personal Info → Account Information → Basic Information → APP ID**.                                   |
 
 After filling in the authentication information, click **"Next"** to proceed to **"Target Configuration"**.
