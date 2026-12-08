@@ -109,6 +109,17 @@ Specify the volume type on the target cloud platform for the disks of the hosts 
 
 Configure target network, private IP, public IP, security group, and MAC address parameters for the hosts to be recovered to satisfy network connection requirements on the target platform.
 
+###### **Network Scenarios**
+
+Network configuration can be set separately for drill and takeover scenarios. You can switch between configuration scenarios using the tabs at the top of the page, and complete single-NIC or multi-NIC configuration according to the actual network environment.
+
+> By default, "Match takeover and drill networks" is selected, in which case the takeover network automatically reuses the drill network configuration and no separate configuration is required. To set different network configurations for drill and takeover, clear this option and then configure the takeover network separately.
+
+1. Click the **"Drill Network"** tab to configure the network used during drill startup.
+2. Click the **"Takeover Network"** tab to configure the network used during formal takeover.
+
+> Note: After clearing "Match takeover and drill networks", you must complete the takeover network configuration separately. If the takeover network configuration is incomplete or invalid, you will not be able to proceed to the next step.
+
 ###### **Single NIC**
 
 **Operation Steps:**
