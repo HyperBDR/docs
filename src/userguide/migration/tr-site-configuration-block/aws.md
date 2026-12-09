@@ -18,8 +18,8 @@ Select "AWS China (SDK v1.34.93)" from the block storage platform dropdown list.
 | **Field**           | **Example**                          | **Description**                                                                           |
 |---------------------|--------------------------------------|-------------------------------------------------------------------------------------------|
 | Block Storage Platform | AWS China (SDK v1.34.93)           | Select AWS China (SDK v1.34.93) from the dropdown list                                    |
-| Access Key ID         | AKIA5SII3Q•••••••••••••••           | The key for accessing AWS API with full account permissions. Log in to the AWS console → hover over the top-right [Username] → click [My Credentials] → select [Users]. |
-| Access Key Secret     | ••••••••••••••••••••••••••••••••    | The secret for accessing AWS API with full account permissions. Log in as above.           |
+| Access Key ID         | AKIA5SII3Q•••••••••••••••           | The key ID for accessing AWS API with the account permissions. For specific permission configuration, refer to [AWS IAM Permission Requirements](../../poc/aws-target-pre-settings.md#aws-iam-permission-requirements). |
+| Access Key Secret     | ••••••••••••••••••••••••••••••••    | The secret key for accessing AWS API with the account permissions. For specific permission configuration, refer to [AWS IAM Permission Requirements](../../poc/aws-target-pre-settings.md#aws-iam-permission-requirements).           |
 | Region               | Automatic / Custom                   | In automatic mode, click "Refresh" to get the latest regions. Select the required AWS region from the dropdown list. |
 | Name                 | test                                 | If not specified, the system will generate a default name for you.                        |
 

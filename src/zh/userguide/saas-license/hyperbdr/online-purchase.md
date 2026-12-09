@@ -32,11 +32,11 @@
 
 ![](./images/onlinepurchaseactivation-disasterresilienceauthorizationsteps-3.png)
 
-4. 点&#x51FB;**“立即订阅”**&#x63D0;交订阅请求后，系统会弹出确认提示，确认是否跳转至第三方支付平台。用户点&#x51FB;**“确认前往”**&#x540E;，系统将在新窗口中打开支付页面，完成付款后即视为订阅成功。
+4. 点击**“立即订阅”**提交订阅请求后，系统会弹出确认提示，确认是否跳转至第三方支付平台。用户点击**“确认前往”**后，系统将在新窗口中打开支付页面，完成付款后即视为订阅成功。
 
 ![](./images/onlinepurchaseactivation-disasterresilienceauthorizationsteps-4.png)
 
-5. 用户在跳转的支付页面中填写有效的支付鉴权信息，点&#x51FB;**“订阅”**&#x4EE5;确认付款。系统将处理支付请求，完成支付后，所选订阅授权将立即生效。
+5. 用户在跳转的支付页面中填写有效的支付鉴权信息，点击**“订阅”**以确认付款。系统将处理支付请求，完成支付后，所选订阅授权将立即生效。
 
 ![](./images/onlinepurchaseactivation-disasterresilienceauthorizationsteps-5.png)
 
@@ -45,6 +45,12 @@
 ![](./images/onlinepurchaseactivation-disasterresilienceauthorizationsteps-6.png)
 
 > 注意：为回馈用户，购买容灾授权后，系统将同步附赠等量的一次性回切授权。该授权专用于回切操作，仅限一次性使用，有效期与容灾授权保持一致。授权不支持续订，但可另行购买，请在有效期内妥善安排使用，确保服务顺利运行。详情可点击页面订阅管理按钮进入页面查看。
+
+7. 在页面中点击 Manage Subscriptions（订阅管理），即可进入订阅管理页面，查看订阅订单信息及订阅状态，并根据需要进行自动续订或取消续订操作。
+
+![](./images/onlinepurchaseactivation-disasterresilienceauthorizationsteps-7.png)
+
+
 
 ## **回切授权步骤**
 
@@ -82,14 +88,18 @@
 
 ![](./images/onlinepurchaseactivation-back-cutauthorizationsteps-3.png)
 
-4. 点&#x51FB;**“立即订阅”**&#x63D0;交订阅请求后，系统会弹出确认提示，确认是否跳转至第三方支付平台。用户点&#x51FB;**“确认前往”**&#x540E;，系统将在新窗口中打开支付页面，完成付款后即视为订阅成功。
+4. 点击**“立即订阅”**提交订阅请求后，系统会弹出确认提示，确认是否跳转至第三方支付平台。用户点击**“确认前往”**后，系统将在新窗口中打开支付页面，完成付款后即视为订阅成功。
 
 ![](./images/onlinepurchaseactivation-back-cutauthorizationsteps-4.png)
 
-5. 用户在跳转的支付页面中填写有效的支付鉴权信息，点&#x51FB;**“订阅”**&#x4EE5;确认付款。系统将处理支付请求，完成支付后，所选订阅授权将立即生效。
+5. 用户在跳转的支付页面中填写有效的支付鉴权信息，点击**“订阅”**以确认付款。系统将处理支付请求，完成支付后，所选订阅授权将立即生效。
 
 ![](./images/onlinepurchaseactivation-back-cutauthorizationsteps-5.png)
 
 6. 授权订阅完成后，系统将自动跳转回控制台首页，用户即可正常访问并使用所订阅的功能与服务。
 
 ![](./images/onlinepurchaseactivation-back-cutauthorizationsteps-6.png)
+
+7. 在页面中点击 Manage Subscriptions（订阅管理），即可进入订阅管理页面，查看订阅订单信息及订阅状态，并根据需要进行自动续订或取消续订操作。
+
+![](./images/onlinepurchaseactivation-disasterresilienceauthorizationsteps-7.png)

@@ -15,8 +15,8 @@ In the recovery platform dropdown, select "Huawei Cloud (Recommended, SDK v3.1.8
 | **Item**                | **Example**                          | **Description**                                                                                                      |
 |-------------------------|--------------------------------------|---------------------------------------------------------------------------------------------------------------------|
 | Select Recovery Platform| Huawei Cloud (Recommended, SDK v3.1.86) | Select Huawei Cloud (Recommended, SDK v3.1.86) from the dropdown list.                                               |
-| Access Key ID           | AKIA5SII3Q•••••••••••••••            | The key for accessing Huawei Cloud API with full account permissions.<br>How to get: Log in to the management console, hover over the top-right [Username] → click [My Credentials] → select [Access Key]. |
-| Access Key Secret       | ••••••••••••••••••••••••••••••••     | The secret key for accessing Huawei Cloud API with full account permissions.<br>How to get: same as above.           |
+| Access Key ID           | AKIA5SII3Q•••••••••••••••            | The key for accessing Huawei Cloud API with the account permissions. For specific permission configuration, refer to [Huawei Cloud IAM Permission Requirements](../../poc/huaweicloud-pre-settings.md#huawei-cloud-iam-permission-requirements). |
+| Access Key Secret       | ••••••••••••••••••••••••••••••••     | The secret key for accessing Huawei Cloud API with the account permissions. For specific permission configuration, refer to [Huawei Cloud IAM Permission Requirements](../../poc/huaweicloud-pre-settings.md#huawei-cloud-iam-permission-requirements).           |
 | Project Name            | cn-east-5                            | The project name for accessing Huawei Cloud API.<br>How to get: Log in to the management console, hover over the top-right [Username] → click [My Credentials] → [API Credentials] → [Project Name]. |
 
 After filling in the authentication information, click **"Next"** to proceed to **"Target Configuration"**.

@@ -7,6 +7,10 @@ export default defineUserConfig({
 
   base: "/",
 
+  // Exclude @include fragment directories (e.g. `_host-dr/`, `_production-site/`)
+  // from being rendered as standalone pages.
+  pagePatterns: ["**/*.md", "!.vuepress", "!node_modules", "!**/_*/**"],
+
   locales: {
     "/": {
       lang: "en-US",
@@ -24,7 +28,7 @@ export default defineUserConfig({
 
   markdown: {
     toc: {
-      level: [2, 3, 4 ],
+      level: [2, 3],
     },
   },
 

@@ -46,6 +46,7 @@ export const zhSidebar = sidebar({
         "hyperbdr-orchestration-best-practices",
         "domain-access-standalone-hyperbdr-change-guide.md",
         "openstack_dhcp_pool_best_practice.md",
+        "hyperbdr-backup-traffic-cost-best-practice.md",
       ],
       collapsible: true,
       expanded: true,
@@ -66,6 +67,7 @@ export const zhSidebar = sidebar({
       prefix: "",
       children: [
         "general-failback-drill",
+        "hyperbdr-vmware-failback-plan-traffic-cost-optimization",
         "hyperbdr-disaster-recovery-failback.md",
         "vmware-failback-drill-reference-guide",
         "openstack-failback-drill-reference-guide",
@@ -102,6 +104,9 @@ export const zhSidebar = sidebar({
       children: [
        "sap-hana-hybrid-cloud-dr-solution",
        "sap-semiconductor-hybrid-cloud-dr-solution",
+       "haitong-brazil-bank-best-practices-standard",
+       "stategrid-best-practices",
+       "imss-huaweicloud-dr"
       ],
       collapsible: true,
       expanded: true,
@@ -506,7 +511,8 @@ export const zhSidebar = sidebar({
           icon: "paper-plane",
           prefix: "orchestration/",
           children: [
-            "dr-group.md"
+            "dr-group.md",
+            "batch-tasks.md"
           ]
         },
         {
