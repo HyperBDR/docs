@@ -66,6 +66,7 @@ export const zhSidebar = sidebar({
       prefix: "",
       children: [
         "general-failback-drill",
+        "hyperbdr-vmware-failback-plan-traffic-cost-optimization",
         "hyperbdr-disaster-recovery-failback.md",
         "vmware-failback-drill-reference-guide",
         "openstack-failback-drill-reference-guide",
