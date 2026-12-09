@@ -46,6 +46,7 @@ export const zhSidebar = sidebar({
         "hyperbdr-orchestration-best-practices",
         "domain-access-standalone-hyperbdr-change-guide.md",
         "openstack_dhcp_pool_best_practice.md",
+        "hyperbdr-backup-traffic-cost-best-practice.md",
       ],
       collapsible: true,
       expanded: true,
@@ -66,6 +67,7 @@ export const zhSidebar = sidebar({
       prefix: "",
       children: [
         "general-failback-drill",
+        "hyperbdr-vmware-failback-plan-traffic-cost-optimization",
         "hyperbdr-disaster-recovery-failback.md",
         "vmware-failback-drill-reference-guide",
         "openstack-failback-drill-reference-guide",
