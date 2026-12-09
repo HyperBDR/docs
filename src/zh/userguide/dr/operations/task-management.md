@@ -1,6 +1,6 @@
 # 任务管理
 
-在 HyperBDR 系统中，用户可通过导航栏进入“运行管理 > 任务管理”模块，查看平台中**容灾**和**回切**所有操作任务的执行情况，涵盖注册、快照、复制等关键任务类型。系统支持任务状态的实时查询、筛选与详情查看，帮助用户全面掌握任务执行进度与结果。
+在 HyperBDR 系统中，用户可通过导航栏进入“运维管理 > 任务管理”模块，查看平台中**容灾**和**回切**所有操作任务的执行情况，涵盖注册、快照、复制等关键任务类型。系统支持任务状态的实时查询、筛选与详情查看，帮助用户全面掌握任务执行进度与结果。
 
 ## 页面功能
 
@@ -16,7 +16,7 @@
 
   * **结束时间**：升序降序排序
 
-![operations-task-management-dr](./images/operations-task-management-dr.png)
+![taskmanagement-dr-1](./images/taskmanagement-dr-1.png)
 
 ### 任务管理说明
 
@@ -31,9 +31,9 @@
 
 > 注：点击“任务状态”字段中的状态信息链接，可跳转至任务详情页，查看完整日志与错误信息。
 
-![operations-task-management-dr](./images/operations-task-management-dr.png)
+![taskmanagement-dr-2](./images/taskmanagement-dr-2.png)
 
-![operations-task-management-dr-click-for-details](./images/operations-task-management-dr-click-for-details.png)
+![taskmanagement-dr-3](./images/taskmanagement-dr-3.png)
 
 ### 其他说明
 

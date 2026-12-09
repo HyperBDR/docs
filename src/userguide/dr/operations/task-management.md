@@ -1,39 +1,42 @@
 # Task Management
 
-In HyperBDR, users can go to "Operations Management > Task Management" to view the execution status of all **DR** and **Failback** tasks, including key types such as registration, snapshot, and replication. The system supports real-time task status queries, filtering, and detailed views, helping users fully track task progress and results.
+In HyperBDR, users can navigate to **"O&M Management > Task Management"** from the top navigation bar to view the execution status of all operation tasks related to **DR** and **Failback** on the platform, covering key task types such as registration, snapshot, and replication. The system supports real-time task status query, filtering, and detail viewing, helping users comprehensively grasp task execution progress and results.
 
-## Page Features
+## Page Functions
 
-Users can quickly search using the top filter options, supporting log filtering by the following fields:
+Users can perform quick queries via the top filter conditions, which support filtering log data by the following fields:
 
-* **Advanced Filters:**
-  * **Task Type:** Select the resource type related to the operation (e.g., VM, user resource, etc.)
-  * **Task Status:** Filter specific operation events by keyword
-  * **Task Name:** Enter a keyword to find the corresponding resource
-  * **End Time:** Sort in ascending or descending order
+* **Advanced Filter:**
 
-![operations-task-management-dr](./images/operations-task-management-dr.png)
+  * **Task Type**: Select the resource type related to the operation (e.g., virtual machines, user resources, etc.)
 
-### Task Management Description
+  * **Task Status**: Filter specific operation events by keyword
 
-| Field Name | Description                                  |
-| ---------- | -------------------------------------------- |
-| Name       | Shows the host or resource name for the task |
-| Task Type  | Shows the type of task, such as registration, snapshot, sync, or replica creation |
-| Start Time | The actual start time of the task            |
-| End Time   | The time the task finished or was interrupted|
-| Execution Time   | How long the task ran                        |
-| Details    | Shows the final result status, with a link to view task details |
+  * **Task Name**: Enter keywords to precisely locate the corresponding resource
 
-> Note: Click the status link in the "Task Status" field to go to the task details page for full logs and error information.
+  * **End Time**: Sort in ascending or descending order
 
-![operations-task-management-dr](./images/operations-task-management-dr.png)
+![taskmanagement-dr-1](./images/taskmanagement-dr-1.png)
 
-![operations-task-management-dr-click-for-details](./images/operations-task-management-dr-click-for-details.png)
+### Task Management Descriptions
 
-### Other Notes
+| Field Name | Description |
+| ---- | ------------------------ |
+| Name | Displays the host or resource name associated with the executed task. |
+| Task Type | Shows the type of the task, such as registration, snapshot, sync, replica creation, etc. |
+| Start Time | The actual start time of the task. |
+| End Time | The time when the task was completed or interrupted. |
+| Execution Time | The duration for which the task was executed. |
+| Details | Displays the final execution result status of the task; click to view task details. |
 
-* The page supports pagination, showing 10 records per page by default. Users can adjust the number of records per page or jump to a specific page using the filter bar at the bottom for quick access to needed information.
-* Task logs record all actions and results during task execution, keeping a complete operation history for tracking and troubleshooting.
+> Note: Click the status link in the "Task Status" field to jump to the task details page, where you can view the complete logs and error information.
 
+![taskmanagement-dr-2](./images/taskmanagement-dr-2.png)
 
+![taskmanagement-dr-3](./images/taskmanagement-dr-3.png)
+
+### Additional Notes
+
+* The page supports pagination, displaying 10 records per page by default. You can adjust the number of records per page or jump to a specific page via the filter bar at the bottom of the page, so as to quickly locate the information you need.
+
+* Task logs are used to record the behaviors and results of the system during the execution of various operation tasks, retaining a complete operation history to facilitate user tracing and troubleshooting.

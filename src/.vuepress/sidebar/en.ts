@@ -47,6 +47,7 @@ export const enSidebar = sidebar({
         "domain-access-standalone-hyperbdr-change-guide.md",
         "hyperbdr-asm-best-practice.md",
         "openstack_dhcp_pool_best_practice.md",
+        "hyperbdr-backup-traffic-cost-best-practice.md",
       ],
       collapsible: true,
       expanded: true,
@@ -67,6 +68,7 @@ export const enSidebar = sidebar({
       prefix: "",
       children: [
         "general-failback-drill",
+        "hyperbdr-vmware-failback-plan-traffic-cost-optimization",
         "hyperbdr-disaster-recovery-failback.md",
         "vmware-failback-drill-reference-guide",
         "openstack-failback-drill-reference-guide",
@@ -510,7 +512,8 @@ export const enSidebar = sidebar({
           icon: "paper-plane",
           prefix: "orchestration/",
           children: [
-            "dr-group.md"
+            "dr-group.md",
+            "batch-tasks.md"
           ]
         },
         {

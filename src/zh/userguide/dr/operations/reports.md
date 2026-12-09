@@ -10,7 +10,7 @@
 | 主机同步数据详细报告    | 统计当前租户下已注册和已解除注册的所有主机的同步任务详情                      |
 | 主机容灾演练详细报告    | 统计当前租户下已注册和已解除注册的所有主机的演练任务详情                      |
 | 主机容灾接管详细报告    | 统计当前租户下已注册和已解除注册的所有主机的接管任务详情                      |
-| 主机容灾周期汇总报告(天) | 统计当前租户下已注册和已解除注册的                                 |
+| 主机容灾周期汇总报告(天) | 统计当前租户下已注册和已解除注册的所有主机的周期统计信息（同步、演练、接管频次及容量趋势） |
 | 容灾云同步网关汇总报告   | 统计当前租户下所有云同步网关的基本信息                               |
 | 容灾云同步网关详细报告   | 统计当前租户下所有云同步网关的详细信息，精确到每块磁盘                       |
 
@@ -55,7 +55,7 @@
 | **Cloud Account Name**         | 云账户名称，表明该网关绑定的是哪个云平台账户。      |
 | **Block Storage Platform**     | 云平台类型，如 OpenStack、VMware 等。  |
 | **User Name**                  | 创建该网关资源的租户或用户名称。             |
-| **Status**                     | 当前云同步网关的工作状态（如“已启用”、“已停用”等）。 |
+| **Status**                     | 当前云同步网关的工作状态（如“已启用”、“已禁用”等）。 |
 | **Health Status**              | 网关运行状态是否健康，如“正常”、“异常”等。      |
 | **Data Transfer Protocol**     | 用于传输数据的协议，如 TCP、iSCSI 等。     |
 | **Region**                     | 所在的云平台区域（Region）。            |
@@ -206,21 +206,23 @@
 
 #### **收集报表**
 
-* 点击【运维管理】>【报告导出】，进入报表页面。
+* 点击 **【运维管理】**>**【报告导出】**，进入报表页面。
 
-![operations-export-report-dr](./images/operations-export-report-dr.png)
+![reports-export-1](./images/reports-export-1.png)
 
-* 点击采集后，根据需要选择报表类型、范围、时区、时间范围、主机等信息后，提交收集
+* 点击 **【导出 (Export)】** 后，根据需要选择报表类型、范围、时区、时间范围等信息，点击下一步：
 
-![operations-export-report-dr-export-dialog](./images/operations-export-report-dr-export-dialog.png)
+![reports-export-2](./images/reports-export-2.png)
 
-![operations-export-report-dr-time-range-next](./images/operations-export-report-dr-time-range-next.png)
+* 在主机选择界面勾选目标主机，点击提交发起报告收集：
+
+![reports-export-3](./images/reports-export-3.png)
 
 #### **下载报告**
 
-选择需要下载的报表行，点击【下载】，即可下载对应报告
+待报表导出完成后，在列表中找到目标报表记录，点击操作列的 **【Download / 下载】**，即可下载生成的报表文件：
 
-![operations-export-report-dr](./images/operations-export-report-dr.png)
+![reports-export-4](./images/reports-export-4.png)
 
 ## **定时报告** 
 
@@ -232,44 +234,52 @@
 
 #### **创建定时报告**
 
-* 点击【运维管理】>【定时报告】，进入定时报表管理页面。
+* 点击 **【运维管理】**>**【定时报告】**，进入定时报表管理页面。
 
-![operations-scheduled-reports-dr](./images/operations-scheduled-reports-dr.png)
+![reports-scheduled-1](./images/reports-scheduled-1.png)
 
-* 点击「+ 创建」按钮，在创建弹窗中按需选择报表类型、统计范围、时区、数据时间范围，配置报告发送渠道、邮件接收对象等参数，填写完成后点击 下一步 进入下一步操作。
+* 点击「+ 创建」按钮，在创建弹窗中按需选择报表类型、统计范围、发送渠道、接收邮箱、发送频率及数据时区，配置完成后点击下一步：
 
-![operations-scheduled-reports-dr-create-step1](./images/operations-scheduled-reports-dr-create-step1.png)
+![reports-scheduled-2](./images/reports-scheduled-2.png)
 
-* 在主机选择界面勾选需要纳入报表统计的目标主机，确认全部参数无误后点击 Submit 提交，即可完成定时报告任务创建。
+* 在主机选择界面勾选需要纳入报表统计的目标主机，确认全部参数无误后点击 **【确定】** 提交，即可完成定时报告任务创建。
 
-![](./images/operations-scheduled-reports-dr-create-step2.png)
+![reports-scheduled-3](./images/reports-scheduled-3.png)
 
-定时任务创建完成后将自动生效，系统会根据预设周期定时采集对应主机业务数据并生成报表；报表生成完成后，将自动通过配置的发送渠道推送至指定接收人，同时可回到定时报告列表页面，查看、下载历史生成的报表文件。
+#### **查看历史记录**
+
+在定时报告任务列表中，用户可随时查看各定时任务的历史生成记录与报表文件：
+
+* 点击目标任务行操作列的 **【History】** 按钮，页面右侧滑出历史记录抽屉：
+
+![reports-scheduled-4](./images/reports-scheduled-4.png)
+
+* 在 History 抽屉中，可查看历次自动采集的报表类型、任务 ID、统计起止时间、执行状态，并支持直接下载历史报表文件：
+
+![reports-scheduled-5](./images/reports-scheduled-5.png)
 
 #### **更多操作**
 
-列表选中目标定时报告任务后，点击【更多操作】下拉按钮，可执行以下管理操作：
+列表勾选目标定时报告任务后，点击上方的 **【Action / 更多操作】** 下拉按钮，可执行以下管理操作：
+
+![reports-scheduled-6](./images/reports-scheduled-6.png)
 
 ##### **修改**
-选中目标定时报告任务，点击【Modify】后系统弹出编辑弹窗，可重新调整报表类型、统计范围、时区、推送渠道、接收邮箱、统计主机、执行周期等全部配置参数，修改完成提交后，新配置将在下一轮定时周期生效。
+选中目标定时报告任务，点击 **【Modify】** 后系统弹出编辑弹窗，可重新调整报表类型、统计范围、时区、推送渠道、接收邮箱、统计主机、执行周期等全部配置参数，修改完成提交后，新配置将在下一轮定时周期生效。
 
-![operations-scheduled-reports-dr-action-hover-modify](./images/operations-scheduled-reports-dr-action-hover-modify.png)
-![operations-scheduled-reports-dr-action-click-modify](./images/operations-scheduled-reports-dr-action-click-modify.png)
+![reports-scheduled-7](./images/reports-scheduled-7.png)
 
 ##### **启用**
-仅针对已停用的定时任务可见，点击【Enable】即可恢复该定时报表任务的自动执行能力，系统将按照预设周期正常采集、推送报表。
+针对已禁用的定时任务，在列表勾选后点击 **【Action】>【Enable】**，即可恢复该定时报表任务的自动执行能力，订阅状态变更为已启用（Enabled）：
 
-![operations-scheduled-reports-dr-action-hover-enable](./images/operations-scheduled-reports-dr-action-hover-enable.png)
-![operations-scheduled-reports-dr-action-click-enable](./images/operations-scheduled-reports-dr-action-click-enable.png)
+![reports-scheduled-8](./images/reports-scheduled-8.png)
 
 ##### **禁用**
-选中正在运行的定时报告任务，点击【Disable】将暂停该任务的周期执行；任务配置信息会完整保留，不会删除，待后续启用后可恢复运行。
+选中正在运行的定时报告任务，在列表勾选后点击 **【Action】>【Disable】**，将暂停该任务的周期执行，订阅状态变更为已禁用（Disabled）；任务配置信息会完整保留，待后续启用后可恢复运行：
 
-![operations-scheduled-reports-dr-action-hover-disable](./images/operations-scheduled-reports-dr-action-hover-disable.png)
-![operations-scheduled-reports-dr-action-click-disable](./images/operations-scheduled-reports-dr-action-click-disable.png)
+![reports-scheduled-9](./images/reports-scheduled-9.png)
 
 ##### **删除**
-选中无需再使用的定时报告任务，点击【Delete】确认后该定时任务将被永久清除，系统不再按周期生成对应报表；删除操作不可逆，执行前请确认无报表归档需求。
+选中无需再使用的定时报告任务，点击 **【Action】**>**【Delete】** 后系统将弹出二次确认对话框，确认后该定时任务将被永久清除；删除操作不可逆，执行前请确认无报表归档需求：
 
-![operations-scheduled-reports-dr-action-hover-delete](./images/operations-scheduled-reports-dr-action-hover-delete.png)
-![operations-scheduled-reports-dr-action-click-delete](./images/operations-scheduled-reports-dr-action-click-delete.png)
+![reports-scheduled-10](./images/reports-scheduled-10.png)
