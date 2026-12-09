@@ -46,6 +46,7 @@ export const zhSidebar = sidebar({
         "hyperbdr-orchestration-best-practices",
         "domain-access-standalone-hyperbdr-change-guide.md",
         "openstack_dhcp_pool_best_practice.md",
+        "hyperbdr-backup-traffic-cost-best-practice.md",
       ],
       collapsible: true,
       expanded: true,

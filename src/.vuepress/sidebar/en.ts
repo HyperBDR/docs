@@ -47,6 +47,7 @@ export const enSidebar = sidebar({
         "domain-access-standalone-hyperbdr-change-guide.md",
         "hyperbdr-asm-best-practice.md",
         "openstack_dhcp_pool_best_practice.md",
+        "hyperbdr-backup-traffic-cost-best-practice.md",
       ],
       collapsible: true,
       expanded: true,
